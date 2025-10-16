@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Upload Notes</title></head>
+<body>
+  <h2>Upload Notes</h2>
+  <form action="UploadServlet" method="post" enctype="multipart/form-data" target="mainFrame">
+    Title: <input name="title" required><br>
+    Description: <textarea name="description"></textarea><br>
+    Category: <input name="category"><br>
+    File: <input type="file" name="file" required><br>
+    <button type="submit">Upload</button>
+  </form>
+</body>
+</html>

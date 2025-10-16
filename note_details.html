@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Note Details</title></head>
+<body>
+  <h2>Note Title</h2>
+  <p><strong>Category:</strong> WebTech</p>
+  <p><strong>Description:</strong> Short description goes here.</p>
+  <p><a href="#">Download File</a></p>
+  <h3>Comments</h3>
+  <div id="comments">No comments yet.</div>
+  <form action="CommentServlet" method="post" target="mainFrame">
+    <textarea name="comment" required></textarea><br>
+    <button type="submit">Add Comment</button>
+  </form>
+</body>
+</html>
